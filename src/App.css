@@ -92,3 +92,12 @@
   background: #aaa;
   cursor: not-allowed;
 }
+
+.message p {
+  line-height: 1.6;
+}
+
+.message.model {
+  white-space: pre-wrap;
+  line-height: 1.8;
+}
